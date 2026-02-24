@@ -1,0 +1,27 @@
+*{
+    padding:5px;
+    margin: 5px;
+    border: 0px;
+}
+body{
+    background-color: yellow;
+}
+header{
+    background-color: orange;
+    width: auto;
+    height: 100;
+}
+nav{
+    background-color:yellowgreen;
+}
+section{
+    background-color:bisque;
+    width: auto;
+}
+aside{
+    background-color: darkblue;
+}
+footer{
+    background-color: skyblue;
+    width: auto;
+    height: 50px;
